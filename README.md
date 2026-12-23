@@ -6,7 +6,7 @@ Register-level (CMSIS) programming on the **Nucleo-F446RE (STM32F446RE)**, with 
 
 | Name | Matric No. | GitHub |
 |------|------------|--------|
-| <MUHAMMAD ADIB ZAKWAN BIN MOHD ZAMRI | <A25KE0281> | @<AdibZak567> |
+| MUHAMMAD ADIB ZAKWAN BIN MOHD ZAMRI | A25KE0281 | @AdibZak567 |
 
 ## Hardware and tools
 
@@ -42,7 +42,11 @@ Milestone_3/   (coming soon)
 
 1. Open the `.uvprojx` file in Keil µVision.
 2. Select device STM32F446RETx, and pin the pack to STM32F4xx_DFP 2.17.1.
-3. Build with F7, flash with F8, and open the ST-LINK virtual COM port at 9600 8N1.
+
+## Milestone 1 (MS1)
+- **Demo Video:** (https://youtube.com/shorts/ci-WMSr-fmw)
+- **Files:** `main.c`, `Blinky Project.uvprojx`
+4. Build with F7, flash with F8, and open the ST-LINK virtual COM port at 9600 8N1.
 
 ## Notes
 
